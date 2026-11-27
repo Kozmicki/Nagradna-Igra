@@ -1,0 +1,13 @@
+{
+  "name": "nagradna-igra",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nagradna igra s prognozama nogometnih utakmica",
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test": "npm --prefix backend test"
+  }
+}
