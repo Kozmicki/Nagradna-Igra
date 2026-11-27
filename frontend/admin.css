@@ -2,6 +2,9 @@
 .login-panel { max-width: 440px; padding: clamp(1.4rem, 5vw, 2.5rem); border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: 0 18px 55px rgb(22 51 39 / 6%); }
 .admin-card { padding: clamp(1rem, 3vw, 1.5rem); border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 10px 35px rgb(22 51 39 / 4%); }
 .panel-title { margin: 0 0 .35rem; color: var(--green); font-size: 1.15rem; font-weight: 800; letter-spacing: -.025em; }
+.match-day-picker { flex-wrap: nowrap; }
+.match-day-label { flex: 0 0 auto; white-space: nowrap; font-size: .6875rem; line-height: 1.2; }
+#match-day { max-width: 100%; flex: 0 1 160px; }
 .admin-match-list { display: grid; gap: .75rem; }
 .admin-match { padding: 1rem; border: 1px solid var(--line); border-radius: 12px; }
 .admin-team { color: var(--green); font-weight: 700; }

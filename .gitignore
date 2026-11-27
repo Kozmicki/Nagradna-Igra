@@ -4,4 +4,5 @@ frontend/nodemodules/
 backend/.env
 backend/.env.example
 .DS_Store
+DS_Store
 npm-debug.log*

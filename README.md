@@ -2,38 +2,6 @@
 
 Web aplikacija za dnevne nogometne prognoze. Korisnički dio i administratorski dashboard poslužuje Express; podaci o utakmicama, sudionicima i postavkama spremaju se u MongoDB.
 
-## Pokretanje
-
-Potrebni su Node.js 18+ i lokalni MongoDB ili MongoDB Atlas.
-
-1. Instalirajte backend i frontend pakete:
-
-   ```sh
-   npm install --prefix backend
-   npm install --prefix frontend
-   ```
-
-2. Uredite već pripremljenu datoteku `backend/.env` i postavite svoju MongoDB adresu u `MONGO_URI`. Lokalno je unaprijed postavljena na `mongodb://127.0.0.1:27017/nagradna-igra`, a port je `3000`.
-3. Za promjenu početne admin lozinke generirajte novi bcrypt hash:
-
-   ```sh
-   npm run admin:hash --prefix backend
-   ```
-
-   Kopirajte hash u `ADMIN_PASSWORD_HASH` u `.env` i po želji promijenite `ADMIN_USERNAME`. `JWT_SECRET` je već nasumično generiran.
-4. Pokrenite MongoDB. Zatim u odvojenim terminalima pokrenite backend s nodemonom i frontend:
-
-   ```sh
-   npm run dev
-   npm run dev:frontend
-   ```
-
-`npm run dev` pokreće backend kroz nodemon, a `npm run dev:frontend` pokreće frontend. Frontend je dostupan na `http://localhost:5173`, a admin sučelje na `http://localhost:5173/admin.html`. Vite prosljeđuje API zahtjeve backendu na portu 3000. Backend također poslužuje obje stranice: `http://localhost:3000` i `http://localhost:3000/admin`.
-
-Početna admin prijava: **username `admin`**, **password `NagradnaIgra2026!`**. Promijeni je prije javne/produkcijske upotrebe.
-
-Bootstrap 5.3 se učitava s jsDelivr CDN-a. Za potpuno offline korištenje preuzmite Bootstrap i poslužite njegove CSS datoteke lokalno.
-
 ## Korištenje
 
 - Administrator može dodati do 10 utakmica po datumu, čak i nakon što su korisnici počeli slati prognoze. Unos utakmica zaključava se kad počne utakmica s najkasnijim početkom. Korisničke prognoze i dalje se zatvaraju zasebno prema postavljenom broju minuta prije početka (zadano 60).
